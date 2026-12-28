@@ -1,0 +1,6 @@
+{
+  "name": "IMOVIES",
+  "description": "Premium 3D movie discovery and ticket booking platform with dedicated Telugu cinema, real-time seat locking, digital QR tickets, and admin verification analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

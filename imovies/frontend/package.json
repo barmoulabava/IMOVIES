@@ -1,0 +1,31 @@
+{
+  "name": "imovies-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "node -e \"import('fs').then(async fs=>{const path=await import('path');const esbuild=await import('esbuild');const walk=d=>fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>{const p=path.join(d,e.name);return e.isDirectory()?walk(p):p;});const files=walk('src').filter(f=>/\\.(js|jsx)$/.test(f));for(const f of files){esbuild.transformSync(fs.readFileSync(f,'utf8'),{loader:f.endsWith('.jsx')?'jsx':'js',jsx:'preserve',sourcefile:f});}console.log('Frontend syntax OK ('+files.length+' files)');})\"",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "framer-motion": "^15.0.3",
+    "lucide-react": "^0.546.0",
+    "react": "^19.0.1",
+    "react-dom": "^19.0.1",
+    "react-router-dom": "^7.18.8",
+    "recharts": "^3.11.3",
+    "socket.io-client": "^4.8.4",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.3",
+    "@vitejs/plugin-react": "^6.1.1",
+    "autoprefixer": "^10.4.21",
+    "esbuild": "^0.25.0",
+    "tailwindcss": "^4.3.3",
+    "vite": "^8.3.0"
+  }
+}
